@@ -1,7 +1,7 @@
-Goal
+#Goal
 
 Create a gameengine in the browser
 
-Exploring
+###Exploring
 
-Adapt the engine on mobile. Huge challenges in the UI
+Adapt the engine on mobile. Huge challenges in the UI.
